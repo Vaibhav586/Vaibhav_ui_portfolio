@@ -1,4 +1,3 @@
-
 /* =====================================
    PROJECT INFORMATION
 ===================================== */
@@ -12,17 +11,6 @@ const projectDetails = {
     objective: 'Present a complex multi-function AI SaaS product clearly — covering lead management, AI agents, workflow automation and analytics — without overwhelming the user. The website needed to communicate the value proposition fast; the dashboard needed to make business data immediately actionable.',
     approach: 'Website: dark ambient grid layout (bg #070913), indigo brand (#6366f1) for product identity, amber (#f5a524) for primary CTAs. Inter Tight for display headings, Inter for body. Dashboard: flat card system with role-based access, activity charts, audit log and a clean sidebar navigation. Design tokens kept consistent across both surfaces.',
     links: [{ label: 'Live website ↗', href: 'https://mme-ai.com' }, { label: 'Live dashboard ↗', href: 'https://mme-ai-dashboard-snowy.vercel.app' }, { label: 'Instagram ↗', href: 'https://www.instagram.com/mme_ai/' }],
-    real: true
-  },
-
-
-  'aaruush': {
-    category: 'WEB DESIGN · FRONTEND · VISUAL IDENTITY',
-    title: "Aaruush '26 — Tech Fest Website",
-    summary: "Aaruush is one of India's premier student-driven techno-management fests, founded in 2007 at SRMIST. The website for Aaruush '26 delivers an immersive dark experience with 3D cockpit visuals, scroll-driven animations and a structured event and timeline layout.",
-    objective: 'Create a high-energy, immersive web experience that communicates the scale and ambition of the fest while remaining navigable and performant across devices.',
-    approach: 'Dark base (#02040c) with orange accent (#ef6522) throughout. Scroll-driven 3D perspective grid, sticky timeline sections, glassmorphic nav pill, and a structured events grid. Montserrat and Raleway for typography. Built with Next.js and deployed at aaruush.org.',
-    links: [{ label: 'Live site ↗', href: 'https://aaruush.org' }],
     real: true
   },
 
