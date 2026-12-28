@@ -150,12 +150,13 @@ filterButtons.forEach((button) => {
     });
 
 
-    // Filter project cards
+    // Filter project cards (supports multiple space-separated categories)
     projectCards.forEach((card) => {
 
+      const categories = (card.dataset.category || '').split(' ');
       const matches =
         selectedFilter === 'all' ||
-        card.dataset.category === selectedFilter;
+        categories.includes(selectedFilter);
 
       card.hidden = !matches;
 
@@ -237,7 +238,7 @@ projectCards.forEach((card) => {
       });
     }
 
-    // Project image gallery
+    // Project image gallery (clickable to enlarge / open full size)
     const galleryEl = document.querySelector('#dialog-gallery');
     if (galleryEl) {
       galleryEl.innerHTML = '';
@@ -245,14 +246,23 @@ projectCards.forEach((card) => {
         galleryEl.style.display = 'grid';
         project.images.forEach(({ src, caption }) => {
           const figure = document.createElement('figure');
+          const link = document.createElement('a');
+          link.href = src;
+          link.target = '_blank';
+          link.rel = 'noreferrer';
+          link.title = `Open ${caption} full size`;
+
           const img = document.createElement('img');
           img.src = src;
           img.alt = caption;
           img.loading = 'lazy';
+
           const figcaption = document.createElement('figcaption');
-          figcaption.textContent = caption;
-          figure.appendChild(img);
-          figure.appendChild(figcaption);
+          figcaption.textContent = `${caption} ↗`;
+
+          link.appendChild(img);
+          link.appendChild(figcaption);
+          figure.appendChild(link);
           galleryEl.appendChild(figure);
         });
       } else {
