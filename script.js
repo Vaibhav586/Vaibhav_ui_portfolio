@@ -22,10 +22,10 @@ const projectDetails = {
     objective: 'Build a cohesive visual campaign around the "Build the skills. Build what\'s next." theme that works smoothly across both print (A4 flyer, event standee) and digital (Instagram Story, campaign poster) formats.',
     approach: 'Anchored the identity in deep navy, electric blue, and upGrad red with high-contrast bold typography. Used consistent pill tags, directional cues, and clear visual hierarchy so every deliverable reads quickly from a distance or on a mobile screen.',
     images: [
-      { src: 'images/AI Data Emerging Tech Flyer A4.webp', caption: 'A4 Programme Flyer' },
-      { src: "images/uGSOT Instagram Story - Build What's Next.webp", caption: 'Instagram Story' },
+      { src: 'images/AI Data Emerging Tech Flyer A4.png', caption: 'A4 Programme Flyer' },
+      { src: "images/uGSOT Instagram Story - Build What's Next.png", caption: 'Instagram Story' },
       { src: "images/uGSOT Admissions Campaign - Build What's Next.png", caption: 'Campaign Poster' },
-      { src: 'images/standee.webp', caption: 'Open Day Standee' }
+      { src: 'images/standee.png', caption: 'Open Day Standee' }
     ],
     real: false
   },
