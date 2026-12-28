@@ -15,6 +15,22 @@ const projectDetails = {
   },
 
 
+  upgrad: {
+    category: 'CAMPAIGN DESIGN · CONCEPT ASSIGNMENT',
+    title: 'upGrad School of Technology — Admissions Campaign',
+    summary: 'A multi-format admissions campaign created as a design assignment for upGrad School of Technology. Note: This is a concept exploration and not an officially published campaign.',
+    objective: 'Build a cohesive visual campaign around the "Build the skills. Build what\'s next." theme that works smoothly across both print (A4 flyer, event standee) and digital (Instagram Story, campaign poster) formats.',
+    approach: 'Anchored the identity in deep navy, electric blue, and upGrad red with high-contrast bold typography. Used consistent pill tags, directional cues, and clear visual hierarchy so every deliverable reads quickly from a distance or on a mobile screen.',
+    images: [
+      { src: 'images/AI Data Emerging Tech Flyer A4.webp', caption: 'A4 Programme Flyer' },
+      { src: "images/uGSOT Instagram Story - Build What's Next.webp", caption: 'Instagram Story' },
+      { src: "images/uGSOT Admissions Campaign - Build What's Next.png", caption: 'Campaign Poster' },
+      { src: 'images/standee.webp', caption: 'Open Day Standee' }
+    ],
+    real: false
+  },
+
+
   w1: {
     category: 'SOCIAL MEDIA CREATIVE · INSTAGRAM',
     title: 'Thread Post',
@@ -219,6 +235,29 @@ projectCards.forEach((card) => {
         a.textContent = label;
         linksEl.appendChild(a);
       });
+    }
+
+    // Project image gallery
+    const galleryEl = document.querySelector('#dialog-gallery');
+    if (galleryEl) {
+      galleryEl.innerHTML = '';
+      if (project.images && project.images.length) {
+        galleryEl.style.display = 'grid';
+        project.images.forEach(({ src, caption }) => {
+          const figure = document.createElement('figure');
+          const img = document.createElement('img');
+          img.src = src;
+          img.alt = caption;
+          img.loading = 'lazy';
+          const figcaption = document.createElement('figcaption');
+          figcaption.textContent = caption;
+          figure.appendChild(img);
+          figure.appendChild(figcaption);
+          galleryEl.appendChild(figure);
+        });
+      } else {
+        galleryEl.style.display = 'none';
+      }
     }
 
     // Hide disclaimer for real projects
