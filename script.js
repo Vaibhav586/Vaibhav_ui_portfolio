@@ -26,17 +26,6 @@ const projectDetails = {
   },
 
 
-  s1: {
-    category: 'SOCIAL MEDIA CREATIVE · INSTAGRAM',
-    title: '04 / Social Creative',
-    summary: 'An Instagram social media creative designed for engagement and visual impact on the feed.',
-    objective: 'Create a visually compelling post that communicates the message clearly and stops the scroll on a busy Instagram feed.',
-    approach: 'Bold composition with strong typographic hierarchy and a consistent colour palette. Designed for portrait format at 1544×1392 for maximum feed presence.',
-    links: [{ label: 'View on Instagram ↗', href: 'https://www.instagram.com/p/CwztojtPZJr/?avpt=MzRlODBiNWFlZA==' }],
-    real: true
-  },
-
-
   viola: {
     category: 'SOCIAL MEDIA CREATIVE · SRMIST',
     title: 'Viola',
