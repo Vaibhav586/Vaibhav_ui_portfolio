@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 :root {
@@ -1679,82 +1678,6 @@ h1, h2, p {
   inset: 15%;
   border-radius: 50%;
   border: 1px solid rgba(165,180,252,.3);
-}
-
-
-/* PROJECT: Aaruush */
-
-.art-aaruush {
-  background: #02040c;
-  color: #fff;
-  padding: 7%;
-  overflow: hidden;
-}
-
-.aaruush-grid {
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(to right, rgba(239,101,34,.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(239,101,34,.08) 1px, transparent 1px);
-  background-size: 40px 40px;
-}
-
-.aaruush-grid:after {
-  content: '';
-  position: absolute;
-  bottom: -20%;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 80%;
-  height: 60%;
-  border-radius: 50%;
-  background: radial-gradient(ellipse, rgba(239,101,34,.22), transparent 70%);
-  filter: blur(30px);
-}
-
-.aaruush-top {
-  position: absolute;
-  top: 7%;
-  left: 7%;
-  font: 9px var(--mono);
-  letter-spacing: .14em;
-  color: rgba(255,255,255,.45);
-  z-index: 2;
-}
-
-.aaruush-title {
-  position: absolute;
-  left: 7%;
-  top: 22%;
-  z-index: 2;
-  font: 700 clamp(48px, 7vw, 90px)/.88 var(--display);
-  letter-spacing: -.08em;
-}
-
-.aaruush-title em {
-  color: #ef6522;
-  font-style: normal;
-}
-
-.aaruush-tag {
-  position: absolute;
-  right: 7%;
-  top: 7%;
-  font: 9px var(--mono);
-  letter-spacing: .12em;
-  color: rgba(255,255,255,.4);
-  z-index: 2;
-}
-
-.aaruush-bottom {
-  position: absolute;
-  bottom: 8%;
-  left: 7%;
-  font: 9px var(--mono);
-  letter-spacing: .12em;
-  color: rgba(255,255,255,.4);
-  z-index: 2;
 }
 
 
