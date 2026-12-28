@@ -1681,6 +1681,146 @@ h1, h2, p {
 }
 
 
+/* PROJECT: upGrad Campaign */
+
+.art-upgrad {
+  background: #0a1638;
+  color: #f8fafc;
+  padding: 7%;
+  overflow: hidden;
+}
+
+.upgrad-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(235, 34, 48, .08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(235, 34, 48, .08) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.upgrad-grid:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 75% 35%, rgba(235, 34, 48, .22) 0%, transparent 60%);
+}
+
+.upgrad-top {
+  position: absolute;
+  top: 7%;
+  left: 7%;
+  font: 9px var(--mono);
+  letter-spacing: .14em;
+  color: #cbd5e1;
+  z-index: 2;
+}
+
+.upgrad-title {
+  position: absolute;
+  left: 7%;
+  top: 22%;
+  z-index: 2;
+  font: 700 clamp(38px, 6vw, 68px)/.92 var(--display);
+  letter-spacing: -.06em;
+}
+
+.upgrad-title em {
+  color: #eb2230;
+  font-style: normal;
+}
+
+.upgrad-sub {
+  position: absolute;
+  left: 7%;
+  top: 58%;
+  z-index: 2;
+  font-size: 13px;
+  color: #cbd5e1;
+  letter-spacing: .02em;
+}
+
+.upgrad-tags {
+  position: absolute;
+  left: 7%;
+  bottom: 16%;
+  z-index: 2;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.upgrad-tags span {
+  padding: 6px 11px;
+  border: 1px solid rgba(255, 255, 255, .25);
+  border-radius: 999px;
+  font: 9px var(--mono);
+  letter-spacing: .1em;
+  color: #f8fafc;
+}
+
+.upgrad-cta {
+  position: absolute;
+  bottom: 7%;
+  left: 7%;
+  font: 10px var(--mono);
+  letter-spacing: .12em;
+  color: #eb2230;
+  z-index: 2;
+}
+
+.upgrad-orb {
+  position: absolute;
+  width: 34%;
+  aspect-ratio: 1;
+  right: 6%;
+  top: 14%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #eb2230, #163a8a);
+  opacity: .55;
+  filter: blur(2px);
+  z-index: 1;
+}
+
+
+/* DIALOG GALLERY */
+
+.dialog-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.dialog-gallery figure {
+  margin: 0;
+  background: #eeece6;
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.dialog-gallery img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+
+.dialog-gallery figcaption {
+  padding: 8px 10px;
+  font: 9px var(--mono);
+  letter-spacing: .08em;
+  color: var(--muted);
+}
+
+@media (max-width: 620px) {
+  .dialog-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
+
 /* COMING SOON CARD */
 
 .project-card-coming-soon {
